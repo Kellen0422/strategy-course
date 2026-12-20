@@ -1,0 +1,725 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:08.526
+Welcome to Module One, Part One, of a course on Development and Design Strategy for commercial real estate in Hong Kong.
+
+2
+00:00:08.476 --> 00:00:19.741
+Module One is about the business logic of real estate development: how a project moves from land to an operating asset, and eventually to a sale or a long-term hold.
+
+3
+00:00:19.741 --> 00:00:35.358
+In this part, we look at that lifecycle from the owner's perspective, ask why an architect's view differs from a developer's, and explore the early stages: land acquisition, highest and best use, feasibility and positioning.
+
+4
+00:00:36.176 --> 00:00:39.337
+Module One is divided into five parts.
+
+5
+00:00:39.287 --> 00:00:44.773
+Part One, today, introduces the owner's perspective and the early stages.
+
+6
+00:00:44.773 --> 00:00:48.743
+Part Two goes deeper into land and highest and best use.
+
+7
+00:00:48.743 --> 00:00:52.670
+Part Three covers feasibility and development appraisal.
+
+8
+00:00:52.670 --> 00:00:57.317
+Part Four covers planning approval, phasing and construction cost.
+
+9
+00:00:57.317 --> 00:01:02.390
+And Part Five covers leasing, stabilisation and asset disposal.
+
+10
+00:01:02.390 --> 00:01:04.743
+Together, about one hour.
+
+11
+00:01:05.556 --> 00:01:07.806
+The course has four modules.
+
+12
+00:01:07.756 --> 00:01:11.829
+Module One is the business logic of real estate development.
+
+13
+00:01:11.829 --> 00:01:16.506
+Module Two is real estate finance and investment analysis.
+
+14
+00:01:16.506 --> 00:01:20.991
+Module Three covers commercial leasing and retail operations.
+
+15
+00:01:20.991 --> 00:01:25.491
+And Module Four looks at asset management and asset enhancement.
+
+16
+00:01:26.296 --> 00:01:30.296
+By the end of this part, you should be able to do three things.
+
+17
+00:01:30.246 --> 00:01:34.569
+First, to see the development lifecycle as the owner sees it.
+
+18
+00:01:34.569 --> 00:01:41.863
+Second, to understand the four early decisions: land, use, feasibility and positioning.
+
+19
+00:01:41.863 --> 00:01:47.069
+And third, to connect design choices to value, cost and risk.
+
+20
+00:01:47.876 --> 00:01:50.684
+Let us begin with the change of standpoint.
+
+21
+00:01:51.456 --> 00:01:57.264
+For most of your career, a project has begun with a design brief written by someone else.
+
+22
+00:01:57.214 --> 00:02:02.053
+Your role is to interpret it, give it form, and persuade the client.
+
+23
+00:02:02.053 --> 00:02:07.950
+But notice where it starts: after a number of important decisions have already been made.
+
+24
+00:02:08.764 --> 00:02:12.955
+On the client side, the centre of gravity moves earlier.
+
+25
+00:02:12.905 --> 00:02:16.346
+Instead of understanding the brief, you help to write it.
+
+26
+00:02:16.346 --> 00:02:22.184
+Instead of designing a mixed-use development, you help judge what kind of development it should be.
+
+27
+00:02:22.184 --> 00:02:31.684
+And instead of persuading a client to approve a design, you help persuade management, and sometimes an investment committee, to approve an investment.
+
+28
+00:02:32.504 --> 00:02:35.562
+The change can be summed up in four questions.
+
+29
+00:02:35.512 --> 00:02:37.954
+Why should this project happen at all?
+
+30
+00:02:37.954 --> 00:02:39.233
+What should it be?
+
+31
+00:02:39.233 --> 00:02:41.101
+How much is it worth spending?
+
+32
+00:02:41.101 --> 00:02:43.292
+And how will success be judged?
+
+33
+00:02:43.292 --> 00:02:48.998
+Design remains central, alongside capital, leasing and operations.
+
+34
+00:02:48.998 --> 00:02:54.674
+You begin to share responsibility for the commercial result that the design helps to create.
+
+35
+00:02:55.476 --> 00:03:03.284
+An architect tends to ask about form, spatial sequence, materials, public space, and who designed it.
+
+36
+00:03:03.234 --> 00:03:15.220
+A development strategist tends to ask about commercial positioning, customers, leasable area and tenant mix, and who invested, who operates it, and how it earns money.
+
+37
+00:03:16.024 --> 00:03:17.921
+Neither lens is better.
+
+38
+00:03:17.871 --> 00:03:27.165
+A financial model can test whether a mix of uses pays, but it cannot easily tell you whether that mix will become a place people want to return to.
+
+39
+00:03:27.165 --> 00:03:31.091
+That is where architectural experience remains valuable.
+
+40
+00:03:31.091 --> 00:03:38.018
+For example, a generous atrium gives up leasable area and costs money to build and maintain.
+
+41
+00:03:38.018 --> 00:03:41.282
+The question is what value it supports in return.
+
+42
+00:03:42.092 --> 00:03:45.430
+The development lifecycle, in three movements.
+
+43
+00:03:46.200 --> 00:03:49.494
+The early stages are about deciding what to do.
+
+44
+00:03:49.444 --> 00:03:55.355
+They begin with land acquisition: securing the site, or the existing buildings.
+
+45
+00:03:55.355 --> 00:03:59.385
+Next comes highest and best use: what should the site become?
+
+46
+00:03:59.385 --> 00:04:03.532
+Then feasibility, which tests whether the idea can work.
+
+47
+00:04:03.532 --> 00:04:07.988
+And then positioning: who it is for, and how it will compete.
+
+48
+00:04:07.988 --> 00:04:11.120
+These four stages are the subject of this part.
+
+49
+00:04:11.933 --> 00:04:15.227
+The middle stages are about deciding how to do it.
+
+50
+00:04:15.177 --> 00:04:19.147
+The appraisal sets out costs, values and returns.
+
+51
+00:04:19.147 --> 00:04:22.147
+Planning approval determines what may be built.
+
+52
+00:04:22.147 --> 00:04:24.912
+Phasing decides the order of delivery.
+
+53
+00:04:24.912 --> 00:04:29.971
+And construction cost turns design into a budget the project must carry.
+
+54
+00:04:29.971 --> 00:04:34.647
+Much of an architect's traditional involvement sits in these middle stages.
+
+55
+00:04:35.467 --> 00:04:38.967
+The later stages are about making the asset perform.
+
+56
+00:04:38.917 --> 00:04:41.652
+Leasing strategy brings in the tenants.
+
+57
+00:04:41.652 --> 00:04:45.446
+Stabilisation is when occupancy and income settle.
+
+58
+00:04:45.446 --> 00:04:52.328
+Finally, asset disposal, or a decision to hold the asset for income, completes the cycle.
+
+59
+00:04:53.135 --> 00:04:56.796
+In practice, these stages are not a straight line.
+
+60
+00:04:56.746 --> 00:04:59.114
+They overlap and loop back.
+
+61
+00:04:59.114 --> 00:05:07.687
+But one point is clear: by the time a design brief reaches an architect, much of the commercial argument has already been framed.
+
+62
+00:05:08.501 --> 00:05:11.559
+A Hong Kong example makes this concrete.
+
+63
+00:05:12.335 --> 00:05:25.658
+On the second of November, twenty twenty-six, Swire Properties announced a plan to invest fifteen billion Hong Kong dollars over the next five years, to expand and redefine Taikoo Place.
+
+64
+00:05:26.435 --> 00:05:29.008
+Look at what the announcement describes.
+
+65
+00:05:28.958 --> 00:05:30.987
+It is not about one building.
+
+66
+00:05:30.987 --> 00:05:37.502
+It brings Taikoo Place, Cityplaza and the Quarry Bay neighbourhood shops together as one district.
+
+67
+00:05:37.502 --> 00:05:52.737
+It includes a next-generation office tower of approximately five hundred thousand square feet, created by redeveloping three existing buildings, with a retail podium linked to Taikoo Place by climate-controlled elevated walkways.
+
+68
+00:05:53.568 --> 00:06:04.965
+Read as a developer, this is a lifecycle in miniature: acquisition, a view on positioning, phasing over five years, and redevelopment of existing assets.
+
+69
+00:06:04.915 --> 00:06:15.341
+The announcement does not reveal Swire's internal process, but it shows the scale of questions that sit with the owner before any individual design is complete.
+
+70
+00:06:16.168 --> 00:06:19.079
+Stage one: land acquisition.
+
+71
+00:06:19.844 --> 00:06:24.255
+For a developer, land is not simply a site for a building.
+
+72
+00:06:24.205 --> 00:06:33.544
+It is usually the first major commitment of capital, and it fixes location, tenure, planning controls and the price to recover.
+
+73
+00:06:33.544 --> 00:06:38.764
+A good design cannot easily rescue a site acquired on the wrong assumptions.
+
+74
+00:06:39.577 --> 00:06:45.400
+In Hong Kong, the first route is the government land sale, by tender or auction.
+
+75
+00:06:45.350 --> 00:06:49.762
+Price, lease conditions and permitted uses are set at the outset.
+
+76
+00:06:49.762 --> 00:06:55.012
+Lease conditions often set requirements that later become constraints in the brief.
+
+77
+00:06:55.844 --> 00:07:07.844
+The second route is lease modification or land exchange, where the permitted use or intensity of an existing lease is changed, usually for a land premium paid to the government.
+
+78
+00:07:07.794 --> 00:07:13.382
+The premium can be a significant cost, shaping both feasibility and design.
+
+79
+00:07:14.184 --> 00:07:22.066
+The third route is acquiring existing buildings, or interests in them, for redevelopment, conversion or enhancement.
+
+80
+00:07:22.016 --> 00:07:28.545
+Occupied buildings, tenants and divided ownership can add time, cost and uncertainty.
+
+81
+00:07:29.356 --> 00:07:38.738
+The fourth route is the joint venture, sharing land, capital and expertise with a partner, such as a landowner or another developer.
+
+82
+00:07:38.688 --> 00:07:43.482
+This can make complex sites possible, but adds another decision-maker.
+
+83
+00:07:44.289 --> 00:07:48.068
+The owner's questions: What exactly are we acquiring?
+
+84
+00:07:48.018 --> 00:07:50.415
+What rights and restrictions come with it?
+
+85
+00:07:50.415 --> 00:07:53.430
+What costs sit beyond the purchase price?
+
+86
+00:07:53.430 --> 00:07:56.430
+And what if the use we assumed is not permitted?
+
+87
+00:07:56.430 --> 00:08:01.768
+For an architect moving client-side, the lesson is to look behind the site boundary.
+
+88
+00:08:01.768 --> 00:08:06.238
+For the developer, it often decides whether the project works at all.
+
+89
+00:08:07.056 --> 00:08:10.217
+Stage two: highest and best use.
+
+90
+00:08:10.972 --> 00:08:21.839
+Highest and best use is generally the reasonably probable use that is legally permissible, physically possible, financially feasible, and most productive.
+
+91
+00:08:22.605 --> 00:08:25.105
+Think of the four tests as a filter.
+
+92
+00:08:25.055 --> 00:08:34.496
+The first, legally permissible, asks what lease conditions, zoning and building controls allow, and what an application might change.
+
+93
+00:08:35.305 --> 00:08:47.393
+The second test, physically possible, asks what the site can support: area, access, levels, ground conditions, servicing and existing structures.
+
+94
+00:08:47.343 --> 00:08:54.431
+Architects contribute most directly here, through massing studies, test fits and area schedules.
+
+95
+00:08:55.253 --> 00:09:03.517
+The third test, financially feasible, asks whether income or sale value can support the cost, including land.
+
+96
+00:09:03.467 --> 00:09:07.173
+A use can pass the first two tests and still fail here.
+
+97
+00:09:07.987 --> 00:09:16.487
+The fourth test, maximally productive, asks which of the options that pass the first three tests makes the best use of the site.
+
+98
+00:09:17.255 --> 00:09:24.328
+The key point for an architect: highest and best use is not the most interesting architectural programme.
+
+99
+00:09:24.278 --> 00:09:28.440
+A use can be spatially compelling and still fail financially.
+
+100
+00:09:29.259 --> 00:09:34.111
+Highest and best use is rarely a single label like office or retail.
+
+101
+00:09:34.061 --> 00:09:38.385
+It is often a proportion of uses, which may change over time.
+
+102
+00:09:39.199 --> 00:09:42.360
+It is not always judged site by site.
+
+103
+00:09:42.310 --> 00:09:48.222
+An owner may accept less than the maximum on one site, if it strengthens the whole district.
+
+104
+00:09:48.222 --> 00:09:51.531
+One Taikoo illustrates this district-level thinking.
+
+105
+00:09:52.332 --> 00:09:59.832
+Public space or cultural uses may earn little rent directly, yet support positioning and surrounding rents.
+
+106
+00:09:59.782 --> 00:10:02.899
+Such strategic choices should be explicit.
+
+107
+00:10:03.712 --> 00:10:06.976
+Stage three: development feasibility.
+
+108
+00:10:07.748 --> 00:10:13.027
+Feasibility asks whether the project should proceed, and on what terms.
+
+109
+00:10:12.977 --> 00:10:19.330
+It brings together at least three questions: market, physical and planning, and financial.
+
+110
+00:10:20.148 --> 00:10:30.677
+The market question asks whether there is demand, at what rent or price, who the competitors are, and how demand might change over the years it takes to deliver.
+
+111
+00:10:31.448 --> 00:10:41.506
+The physical and planning question asks whether the site can deliver the area and quality required, what approvals are needed, and how long they will take.
+
+112
+00:10:42.281 --> 00:10:51.986
+The financial question asks whether expected revenues support the costs, the time and the risk, while leaving a return acceptable to the investor.
+
+113
+00:10:52.749 --> 00:10:54.910
+Feasibility is iterative.
+
+114
+00:10:54.860 --> 00:11:01.243
+A weak result sends the team back to the use, mix, design, timing or land price.
+
+115
+00:11:01.243 --> 00:11:06.154
+Every number is an estimate, so know which assumptions move the answer most.
+
+116
+00:11:06.154 --> 00:11:08.169
+Module Two covers these.
+
+117
+00:11:08.983 --> 00:11:15.541
+One idea explains much of how developers think about land and design: residual land value.
+
+118
+00:11:15.491 --> 00:11:17.638
+The logic works backwards.
+
+119
+00:11:17.638 --> 00:11:20.535
+Start with the completed project's value.
+
+120
+00:11:20.535 --> 00:11:23.977
+Subtract delivery costs, but not the land.
+
+121
+00:11:23.977 --> 00:11:27.344
+Then subtract the developer's required return.
+
+122
+00:11:27.344 --> 00:11:32.271
+What remains is, broadly, what the land is worth to that developer.
+
+123
+00:11:33.083 --> 00:11:39.597
+If the land, including any premium, costs less than the residual, there is room to proceed.
+
+124
+00:11:39.547 --> 00:11:47.238
+If more, something must change: use, density, design, cost, timing or price.
+
+125
+00:11:47.238 --> 00:11:56.474
+Design that raises value or lowers cost increases what the land can support; design that adds cost without value reduces it.
+
+126
+00:11:57.283 --> 00:12:02.915
+A hypothetical illustration, in index units, not from any real project.
+
+127
+00:12:02.865 --> 00:12:11.144
+Suppose the completed project is worth one thousand, delivery costs are six hundred, and the required return is one hundred.
+
+128
+00:12:11.144 --> 00:12:14.041
+The residual land value is three hundred.
+
+129
+00:12:14.041 --> 00:12:17.850
+If the land costs two hundred and fifty, there is room.
+
+130
+00:12:17.850 --> 00:12:23.585
+If three hundred and sixty, the scheme fails, unless value rises or costs fall.
+
+131
+00:12:24.416 --> 00:12:26.327
+Now a design variant.
+
+132
+00:12:26.277 --> 00:12:32.954
+Suppose a stronger design lifts the completed value to one thousand and eighty, but adds forty to cost.
+
+133
+00:12:32.954 --> 00:12:36.145
+The residual becomes three hundred and forty.
+
+134
+00:12:36.145 --> 00:12:39.542
+The design has improved land value by forty.
+
+135
+00:12:39.542 --> 00:12:51.792
+But if the added cost and lost leasable area bring no extra value, the residual falls, and the design weakens the project in the owner's terms, however good it is architecturally.
+
+136
+00:12:52.596 --> 00:12:58.022
+This is the conversation a client-side design strategist must be able to join.
+
+137
+00:12:57.972 --> 00:13:06.134
+The aim is not to reduce architecture to arithmetic, but to show how a design choice moves value, cost and risk.
+
+138
+00:13:06.134 --> 00:13:13.531
+It also helps you defend good design, and recognise early when an idea may not survive the financial test.
+
+139
+00:13:14.344 --> 00:13:17.182
+Stage four: market positioning.
+
+140
+00:13:17.948 --> 00:13:20.095
+Positioning differs from use.
+
+141
+00:13:20.045 --> 00:13:24.692
+Use asks what the project is, in planning and economic terms.
+
+142
+00:13:24.692 --> 00:13:32.765
+Positioning asks who it is for, what it stands for, and why a tenant or customer would choose it over the alternatives.
+
+143
+00:13:33.581 --> 00:13:39.654
+It shapes target tenants, rents, the public realm and the story told to investors.
+
+144
+00:13:39.604 --> 00:13:48.295
+For designers, positioning is often the most direct link between the owner's commercial thinking and the character of the architecture.
+
+145
+00:13:49.115 --> 00:13:52.806
+One Taikoo is also a public statement of positioning.
+
+146
+00:13:52.756 --> 00:14:07.653
+Swire describes expanding Taikoo Place from a world-class business hub into a vibrant mixed-use destination, combining offices, retail, hospitality and residential with arts, culture, wellness and community.
+
+147
+00:14:07.653 --> 00:14:12.991
+That expresses an ambition, but does not by itself prove the financial case.
+
+148
+00:14:12.991 --> 00:14:17.712
+The strategist must connect it to demand, competition and cost.
+
+149
+00:14:18.519 --> 00:14:23.769
+Positioning leads to the development mix: which uses, in what proportion.
+
+150
+00:14:24.523 --> 00:14:31.670
+A hypothetical exercise: a project of one hundred thousand square metres is tested in three mixes.
+
+151
+00:14:31.620 --> 00:14:40.075
+Offices take sixty percent in Option A, forty-five in B, and thirty-five in C. Illustrative only.
+
+152
+00:14:40.895 --> 00:14:45.689
+An architect might ask which mix makes the best spatial experience.
+
+153
+00:14:45.639 --> 00:14:49.212
+The owner also asks: which demand is stronger?
+
+154
+00:14:49.212 --> 00:14:52.050
+Which use earns more, and costs more?
+
+155
+00:14:52.050 --> 00:14:54.006
+What if offices stay weak?
+
+156
+00:14:54.006 --> 00:14:55.800
+Can uses change later?
+
+157
+00:14:55.800 --> 00:15:06.139
+Here spatial imagination matters commercially: a model can calculate a mix's return, but cannot easily judge whether it will become a convincing place.
+
+158
+00:15:06.939 --> 00:15:09.541
+So what do these early stages produce?
+
+159
+00:15:09.491 --> 00:15:14.491
+Not yet a building, but decisions to be translated into a design brief.
+
+160
+00:15:15.305 --> 00:15:25.305
+The brief carries forward the land and its constraints, the view of highest and best use, the feasibility conclusions, and the positioning and mix.
+
+161
+00:15:25.255 --> 00:15:31.799
+From these come the vision, target tenants, uses and areas, budget and commercial tests.
+
+162
+00:15:32.613 --> 00:15:41.480
+If those decisions are vague, the architect inherits the uncertainty, and iterations can become debates about objectives never agreed.
+
+163
+00:15:41.430 --> 00:15:46.033
+If clear, design can be ambitious within a defined purpose.
+
+164
+00:15:46.849 --> 00:15:54.025
+Writing that brief, selecting architects and guiding design is where your experience transfers most directly.
+
+165
+00:15:53.975 --> 00:16:00.049
+The difference is the side of the table: you would be defining the purpose, not only interpreting it.
+
+166
+00:16:00.883 --> 00:16:06.353
+Looking ahead: Part Two goes deeper into land and highest and best use.
+
+167
+00:16:06.303 --> 00:16:09.568
+Part Three covers feasibility and appraisal.
+
+168
+00:16:09.568 --> 00:16:13.185
+Part Four, planning, phasing and cost.
+
+169
+00:16:13.185 --> 00:16:17.465
+Part Five, leasing, stabilisation and disposal.
+
+170
+00:16:18.287 --> 00:16:20.978
+Let me close with five short points.
+
+171
+00:16:20.928 --> 00:16:28.737
+First, the owner's lifecycle begins before design, with land, use, feasibility and positioning.
+
+172
+00:16:29.553 --> 00:16:38.317
+Second, architects and developers ask different questions about the same project, and the real value lies in connecting the two.
+
+173
+00:16:39.087 --> 00:16:51.851
+Third, highest and best use is a filter of what is legally permissible, physically possible, financially feasible and maximally productive, not simply a preference for a programme.
+
+174
+00:16:52.603 --> 00:17:00.073
+Fourth, residual land value links design choices to value, cost, and what the land can support.
+
+175
+00:17:00.839 --> 00:17:05.883
+Fifth, positioning and mix decide what the design brief should ask for.
+
+176
+00:17:06.651 --> 00:17:08.739
+An exercise to finish.
+
+177
+00:17:08.689 --> 00:17:11.336
+Choose a mixed-use project you know well.
+
+178
+00:17:11.336 --> 00:17:20.792
+What had the owner already decided before the architect was appointed: the site logic, the use, the target market, the commercial test?
+
+179
+00:17:20.792 --> 00:17:24.218
+And where did the design later challenge those decisions?
+
+180
+00:17:24.218 --> 00:17:29.409
+In the next part, we look at land and highest and best use in more depth.
+
+181
+00:17:29.409 --> 00:17:30.953
+Thank you for listening.
